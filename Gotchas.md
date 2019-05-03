@@ -1,0 +1,1 @@
+Python 3.6 has been tested to work.  Due to [this bug in celery](https://github.com/celery/celery/issues/4500), Python 3.7 will reliably fail.
